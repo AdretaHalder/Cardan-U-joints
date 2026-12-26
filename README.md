@@ -2,7 +2,7 @@
 
 A universal joint modelled in Autodesk Inventor. It connects two shafts that meet at an angle and passes rotation from one to the other.
 
-![Isometric view](images/isometric.png)
+![Isometric view](05-Cardan%20U-joints/images/isometric.png)
 
 ## Parts
 
@@ -19,7 +19,7 @@ A universal joint modelled in Autodesk Inventor. It connects two shafts that mee
 
 | Side | Top | End |
 |---|---|---|
-| ![Side](images/side-view.png) | ![Top](images/top-view.png) | ![End](images/isometric-end.png) |
+| ![Front](05-Cardan%20U-joints/images/isometric-end.png) | ![Top](05-Cardan%20U-joints/images/top-view.png) | ![Right](05-Cardan%20U-joints/images/side-view.png) |
 
 ## How to open
 
